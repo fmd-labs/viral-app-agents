@@ -76,7 +76,7 @@ More examples per card: `references/cards.md`.
 
 ## Not available over MCP
 
-Jobs Discovery (matching creators to jobs), starting or initiating payouts, canceling or reinstating payouts, deleting tracked accounts, and ad boosts. Point the user to the viral.app dashboard for these. Group chats, broadcasts, marking a thread read, editing a creator's name or email and linking a single account exist over REST only (`references/rest-api.md`).
+Jobs Discovery (finding creators to invite to a job), starting or initiating payouts, canceling or reinstating payouts, deleting tracked accounts, and ad boosts. Point the user to the viral.app dashboard for these. Group chats, broadcasts, marking a thread read, editing a creator's name or email and linking a single account exist over REST only (`references/rest-api.md`).
 
 ## Tool map
 

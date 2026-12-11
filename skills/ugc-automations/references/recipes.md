@@ -6,7 +6,7 @@ Each recipe: what the user says, the event and filters, and what to do per event
 
 - Say: "Whenever a creator applies to the Habit Tracker job, summarize the application and draft a reply for me to approve."
 - Event: `application.submitted` with `{ "jobId": "orgjob_…" }` (`list_jobs` for the id).
-- Per event: `get_application` → short summary (country, languages, portfolio, fit with the job's requirements) → draft reply → wait for approval → `reply_to_application` (optionally `status: "in_review"`).
+- Per event: `get_application` → short factual summary (name, country, languages, portfolio link, the applicant's message in their words) → draft reply → wait for approval → `reply_to_application` (with a status only when the user picks one).
 
 ## Creator messages
 
