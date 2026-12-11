@@ -55,7 +55,7 @@ One creator or a CSV, the same chain:
 The brand links accounts; creators cannot submit their own handles through the API yet.
 
 - **Link**: `update_creator_accounts` replaces the creator's whole list: read `get_creator` first and send every account to keep plus the new ones. `force: true` takes an account from another creator: only after the user confirms. Over REST, one account can also be linked on its own (`PUT /accounts/tracked/{orgAccountId}/creator`), but that call moves an account from another creator without any warning: check the account's current creator first (`GET /accounts/tracked`) and ask before moving it.
-- **Hired applicants**: their profile handles are on the application (`get_application`, `socialAccounts[].initialUsername`, which can be out of date: ask the creator when in doubt). Accepting an application does not track them: show the handles to the user, then track and link them like any handle.
+- **Accepted applicants**: their profile handles are on the application (`get_application`, `socialAccounts[].initialUsername`, which can be out of date: ask the creator when in doubt). Accepting an application does not track them: show the handles to the user, then track and link them like any handle.
 - **Missing accounts**: a creator row warns `no_account` (also `account_sync_error`, `tracking_paused`, `individual_tracking_only`). To get handles, ask the creator in chat (`references/nudges.md`), show the user what they send, and track and link only the handles the user confirms.
 - Deleting tracked accounts is dashboard-only; pausing tracking is the alternative.
 

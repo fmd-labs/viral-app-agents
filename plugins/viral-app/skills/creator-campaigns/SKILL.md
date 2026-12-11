@@ -1,6 +1,6 @@
 ---
 name: creator-campaigns
-description: Run viral.app Creator Hub workflows end to end. Link briefs to campaigns (writing one is creator-briefs), create, change, end or copy campaigns through the required preview step, assign and unassign creators, draft and publish job postings, review and answer applications, and read payouts (due, upcoming, paid, breakdowns). Use for any campaign, brief link, job posting, application or payout question in viral.app; the creator roster and chat are creator-management. Starting or canceling payouts and Jobs Discovery are dashboard-only.
+description: Run viral.app Creator Hub workflows end to end. Link briefs to campaigns (writing one is creator-briefs), create, change, end or copy campaigns through the required preview step, assign and unassign creators, draft and publish job postings, read and answer applications, and read payouts (due, upcoming, paid, breakdowns). Use for any campaign, brief link, job posting, application or payout question in viral.app; the creator roster and chat are creator-management. Starting or canceling payouts and Jobs Discovery are dashboard-only.
 ---
 
 # Creator Hub: campaigns, jobs, applications, payouts
@@ -17,7 +17,8 @@ Load `viral-app-mcp` first if its conventions (ids, units, credits) are not in c
 6. **Units differ.** Campaign specs: major units (10 = 10.00). Job amounts, due and upcoming payouts: minor units (divide by 10^precision). Paid payouts: major units.
 7. **Read before replace.** `update_job` replaces the whole posting, `update_brief` `sampleVideos` replaces the list, `update_creator_accounts` replaces linked accounts: read first, send everything to keep.
 8. **Idempotent messages.** `send_chat_message` and `reply_to_application` take a fresh random `clientMessageId` (8 to 64 chars) per message; reuse it only to retry the same message.
-9. **Dashboard only.** Starting or initiating payouts, canceling or reinstating them, Jobs Discovery (matching creators to jobs), deleting tracked accounts and ad boosts are not available over MCP.
+9. **Dashboard only.** Starting or initiating payouts, canceling or reinstating them, Jobs Discovery (finding creators to invite to a job), deleting tracked accounts and ad boosts are not available over MCP.
+10. **The user decides on applicants.** Show applications with their facts; do not rate, rank or shortlist them. Set a status only on applicants the user names.
 
 ## Workflows
 
