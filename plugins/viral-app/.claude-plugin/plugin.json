@@ -1,6 +1,6 @@
 {
   "name": "viral-app",
-  "version": "0.5.1",
+  "version": "0.5.2",
   "description": "Connect viral.app to your agent: OAuth MCP server with 100+ tools for UGC analytics, account and video tracking, tags, Creator Hub campaigns, briefs, job postings, applications, creator chat and payouts, the viral video library and live TikTok/Instagram/YouTube lookups, with interactive cards and event automations, plus seven workflow skills.",
   "author": {
     "name": "FMD Labs",
@@ -9,6 +9,7 @@
   "homepage": "https://viral.app/app/org/api/agents",
   "repository": "https://github.com/fmd-labs/viral-app-agents",
   "license": "MIT",
+  "privacyPolicyUrl": "https://viral.app/legal/privacy",
   "keywords": [
     "viral.app",
     "mcp",

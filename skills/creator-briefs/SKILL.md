@@ -29,15 +29,15 @@ Over MCP, load `viral-app-mcp` first if its conventions are not in context. Over
    - Who should read it? Everyone at the brand (creators who join later too) · up to 3 campaigns without a brief · specific creators · not now (a draft; the default).
 3. **Round 2**, one round per path:
    - From zero: the product (rule 1), always asked, then as the niche path.
-   - Viral videos in my niche: the product when the accounts do not settle the niche, then the library search, the candidates, the one thing the viewer should do after watching, and anything that must be in or out (optional).
-   - My creators' best videos: the tracked-videos search, the candidates, the one thing the viewer should do, and anything that must be in or out (optional).
+   - Viral videos in my niche: the product when the accounts do not settle the niche, then the library search, the sample videos to pick from, the one thing the viewer should do after watching, and anything that must be in or out (optional).
+   - My creators' best videos: the tracked-videos search, the sample videos to pick from, the one thing the viewer should do, and anything that must be in or out (optional).
    - Better structure: the one thing the viewer should do, and what must be in or out ("nothing special" is a fine answer), then the tracked-videos search.
    The viewer's action becomes the call to action and "The one idea"; the in/out answer fills "Must include" and "Avoid" (without one: the product moment and an ad disclosure in, claims you cannot back up out).
 4. **Find samples**, one search per source, then decide from what came back:
    - Viral library: `search_viral_video_library` with 3 to 6 words for the niche and the angle in `search` ("college study planner app", "syllabus deadline panic"), `limit` 12, default sort (relevance). Long sentences match nothing: an empty result gets one retry with fewer words or `related: true` before you conclude the library has nothing. Pass `languages` for the language the videos should be in (for example `["en"]`): without it the API searches every language. Results carry `formatPrimary`, `hookArchetype`, `hookTextOverlay`, `whyItWorked` and `replicationTip`.
    - Own tracked videos: `get_top_videos` over the last 90 days, `metric: "viewCountInPeriod"`, `limit` 20.
    - A source with nothing on the product: say so in one line and use the other one.
-   - Show 3 to 5 candidates (cards in clients with UI), one line each on what it shows a creator, then ask which to attach. "More like this one": `find_similar_viral_videos`. One standout to study: `get_viral_video_insights`. Say facet values in plain words ("curiosity gap", not `curiosity_gap`).
+   - Show 3 to 5 videos (cards in clients with UI), one line each on what it shows a creator, then ask which to attach. "More like this one": `find_similar_viral_videos`. One standout to study: `get_viral_video_insights`. Say facet values in plain words ("curiosity gap", not `curiosity_gap`).
 5. **Write the brief** (`references/brief-writing.md`): 200 to 350 words, the fixed sections, each pick labeled ("Money-glitch hook") and referenced by number under "Learn from the samples". The `name` is internal (creators never see it): product plus angle, for example "Plannr: deadline panic". Show the brief in full, ask rule 4's question.
 6. **Create on yes**:
    - `create_brief` with `name`, `contentMarkdown`, `notify: false`.
@@ -56,7 +56,7 @@ Agents with their own interface (a swipe deck, a gallery) run steps 4 to 6 with 
 
 ## Samples for an existing brief
 
-`get_brief` and read it like a creator: product, viewer, the one idea, what is in or out, and the samples it already has (at most 10 in total). New samples are appended after the existing ones (duplicates are skipped), so they continue its numbering. Ask the source (tracked videos, library or both) and any direction, search once per source, show 3 to 5 candidates, then `add_brief_sample_videos` with the picks and labels, with the notify question by rule 5. If the brief's text is still empty or the editor's placeholder ("Instructions coming soon."), offer to write it from the new samples. If the samples pull somewhere the text does not go, offer the one-sentence edit.
+`get_brief` and read it like a creator: product, viewer, the one idea, what is in or out, and the samples it already has (at most 10 in total). New samples are appended after the existing ones (duplicates are skipped), so they continue its numbering. Ask the source (tracked videos, library or both) and any direction, search once per source, show 3 to 5 videos, then `add_brief_sample_videos` with the picks and labels, with the notify question by rule 5. If the brief's text is still empty or the editor's placeholder ("Instructions coming soon."), offer to write it from the new samples. If the samples pull somewhere the text does not go, offer the one-sentence edit.
 
 ## Improving a brief
 

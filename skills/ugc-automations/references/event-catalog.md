@@ -97,7 +97,7 @@ Filters on every payout event except `payout_hold.changed` (none): `campaignId`,
 | --- | --- | --- | --- |
 | `job.created` / `job.updated` / `job.deleted` | Created (draft or published) or duplicated; a published or paused posting was edited; deleted | `jobId` | `job.productDescription` |
 | `job.status_changed` | Published, paused or resumed | `jobId` | `job.productDescription` |
-| `application.created` | A creator applied (`source: applied`) or your team invited a matched creator (`invited`) | `jobId`, `creatorUserId` | none |
+| `application.created` | A creator applied (`source: applied`) or your team invited a creator from Jobs Discovery (`invited`) | `jobId`, `creatorUserId` | none |
 | `application.submitted` | An application arrived and waits on your team; count applications by this one | `jobId`, `creatorUserId` | none |
 | `application.status_changed` | Moved to in review, accepted, rejected, withdrawn, answered, declined, retracted or auto-closed after 14 days | `jobId`, `creatorUserId`, `status` | none |
 
